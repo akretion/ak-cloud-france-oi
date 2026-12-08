@@ -17,11 +17,11 @@ Odoo modules for managing assets, SSO integration
 
 [//]: # (addons)
 
-Unported addons
----------------
+Available addons
+----------------
 addon | version | maintainers | summary
 --- | --- | --- | ---
-[database_age_cron](database_age_cron/) | 20.0.1.0.0 (unported) |  | Run a cron that determines database age
+[database_age_cron](database_age_cron/) | 20.0.1.0.0 |  | Run a cron that determines database age
 
 [//]: # (end addons)
 
